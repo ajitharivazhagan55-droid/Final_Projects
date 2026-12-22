@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+*.db
+uploads/
+instance/
+.pytest_cache/
+htmlcov/
+dist/
+node_modules/
+frontend/dist/

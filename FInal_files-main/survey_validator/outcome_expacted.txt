@@ -1,0 +1,20 @@
+The application should deliver six major outcomes:
+1. Premium comparison: Previous-year vs current-year premium and percentage difference.
+2. Reason analysis: Identify exactly why the premium increased or decreased.
+3. Clickable drill-down: Click any percentage to see changed coverage limits, deductibles, discounts, rating factors and supporting calculations.
+4. Evidence & governance: Trace every change back to the uploaded survey and maintain version history.
+5. Decision quality assurance: Test extraction accuracy, calculations, anomaly detection and explanation accuracy.
+6. Reviewer approval: Resolve exceptions, record comments and approve the final report.
+Example application screens
+ 
+The generated dashboard above illustrates how these features can come together in one application.
+How the demo should work
+- Analyst: Uploads previous-year and current-year survey documents.
+- AI: Extracts information and categorises scenarios.
+- Premium analysis: Calculates the difference and explains the reasons.
+- Drill-down: Shows the exact parameters and rating factors responsible for each change.
+- Quality assurance: Checks calculations, evidence and anomalies.
+- Reviewer: Verifies the results and approves the report.
+Important: All figures in this mock-up are illustrative synthetic data, not actual insurance rating results.
+
+My recommendation is to make the Premium Comparison + Reason Analysis + Decision Quality Assurance the three main highlights of your demonstration. These will communicate the business value much better than simply showing an AI document-upload application.
